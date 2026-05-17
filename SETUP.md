@@ -2,6 +2,8 @@
 
 Use this checklist during the first assistant-guided setup session.
 
+Related docs: [[START_HERE]], [[GUARDRAILS]], [[00 Inbox/first-run|First Run Prompt]], and [[VAULT_MAP]].
+
 ## Machine Setup
 
 - [ ] Confirm operating system.
@@ -17,6 +19,7 @@ Use this checklist during the first assistant-guided setup session.
 - [ ] Open `00 Inbox/first-run.md`.
 - [ ] Run the first-run prompt with an assistant.
 - [ ] Capture three real notes.
+- [ ] Open [[VAULT_MAP]] and confirm the graph has starter links.
 
 ## First Test
 
@@ -26,3 +29,4 @@ The vault is working when:
 - [ ] You know where new notes go.
 - [ ] You have at least three notes in `00 Inbox`.
 - [ ] You can explain what `01 Projects`, `02 Areas`, `03 Resources`, and `04 Archive` are for.
+- [ ] You know where to find [[03 Resources/Tools/Obsidian|Obsidian]], [[03 Resources/Tools/Graphify|Graphify]], and [[03 Resources/Tools/QMD|QMD]] notes.

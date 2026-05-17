@@ -1,6 +1,8 @@
 # First Run Prompt
 
-Paste this into Claude, Codex, ChatGPT, or another capable assistant.
+Paste this into Codex, Claude Code, or another assistant that can work with local files.
+
+Related docs: [[START_HERE]], [[SETUP]], [[GUARDRAILS]], and [[VAULT_MAP]].
 
 ```text
 You are helping me set up this Lazy Second Brain vault.
@@ -27,6 +29,7 @@ Check that these core components exist:
 - SETUP.md
 - GUARDRAILS.md
 - 03 Resources/Tools
+- VAULT_MAP.md
 
 Then help me:
 1. Open the vault in Obsidian.
@@ -34,6 +37,7 @@ Then help me:
 3. Confirm how the folders are meant to be used.
 4. Capture three simple notes in 00 Inbox.
 5. Update SETUP.md with anything still manual or unfinished.
+6. Open VAULT_MAP.md and confirm the starter graph links are visible.
 
 When done, confirm the vault is usable and tell me exactly what to open next.
 ```
